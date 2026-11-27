@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dalila & Pedro · 29 de maio de 2027</title>
+<meta name="description" content="Save the date: casamento de Dalila & Pedro, 29 de maio de 2027, em Teresina - PI. Site em produção: em breve, todos os detalhes aqui.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#93aea9">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://dalilaepedro.com.br/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Dalila & Pedro">
+<meta property="og:url" content="https://dalilaepedro.com.br/">
+<meta property="og:title" content="Dalila & Pedro · 29 de maio de 2027">
+<meta property="og:description" content="Site em produção! Em breve, todos os detalhes do casamento em Teresina.">
+<meta property="og:image" content="https://dalilaepedro.com.br/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Save the date: Dalila & Pedro, 29 de maio de 2027, Teresina - PI">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="favicon-48.png" sizes="48x48" type="image/png">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="lora.woff2" as="font" type="font/woff2" crossorigin>
+
+<style>
+  @font-face {
+    font-family: "Lora";
+    src: url("lora.woff2") format("woff2");
+    font-weight: 400 700;
+    font-style: normal;
+    font-display: swap;
+  }
+
+  /* Cores tiradas do save the date */
+  :root {
+    --ceu: #93aea9;
+    --areia: #c9b69c;
+    --pessego: #ebb88e;
+    --cafe: #3e2b19;
+    --ferrugem: #a33a0e;
+  }
+
+  * { box-sizing: border-box; }
+
+  html {
+    background: var(--pessego);
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    min-height: 100svh;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    place-items: center;
+    padding:
+      max(1.5rem, env(safe-area-inset-top))
+      max(1.25rem, env(safe-area-inset-right))
+      max(1.5rem, env(safe-area-inset-bottom))
+      max(1.25rem, env(safe-area-inset-left));
+    color: var(--cafe);
+    font-family: "Lora", Georgia, "Times New Roman", serif;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    /* o mesmo céu do convite: azul no alto, pêssego embaixo */
+    background:
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .24 0 0 0 0 .17 0 0 0 0 .1 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E"),
+      linear-gradient(180deg, var(--ceu) 0%, var(--areia) 45%, var(--pessego) 100%);
+  }
+
+  main {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+    border: 0;
+  }
+
+  /* O save the date, como um cartão impresso */
+  .convite {
+    display: block;
+    width: clamp(15rem, calc((100svh - 9rem) * 0.5877), 32rem);
+    max-width: 100%;
+    margin: 0;
+  }
+
+  .convite img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1112 / 1892;
+    border-radius: 6px;
+    background: var(--areia);
+    box-shadow:
+      0 1px 2px rgb(62 43 25 / 0.18),
+      0 22px 44px -22px rgb(62 43 25 / 0.55);
+  }
+
+  .contagem {
+    margin: 1.1rem 0 0;
+    min-height: 1.3em;
+    color: var(--ferrugem);
+    font-size: clamp(1.5rem, 6.2vw, 1.75rem);
+    font-weight: 600;
+    line-height: 1.3;
+  }
+
+  /* Tela larga: a arte desmontada e remontada na horizontal.
+     À esquerda, os galhos de caju e os letreiros; à direita, a mangueira com o casal,
+     que termina esfumada no papel. Tudo sobre o mesmo céu. */
+  .paisagem { display: none; }
+
+  @media (min-width: 50rem) and (min-aspect-ratio: 6/5) {
+    body { display: block; padding: 0; }
+    main { display: none; }
+
+    .paisagem {
+      --cena-h: min(94vh, calc(58vw / 1.088));
+      --topo-w: min(calc(100vw - var(--cena-h) * 1.088 * 0.8), calc((100vh - 8rem) * 1.278), 76rem);
+      display: block;
+      position: fixed;
+      inset: 0;
+      overflow: hidden;
+    }
+
+    .cena {
+      position: absolute;
+      right: 0;
+      bottom: 0;
+      height: var(--cena-h);
+      width: auto;
+    }
+
+    .coluna {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 0;
+      width: var(--topo-w);
+      display: flex;
+      flex-direction: column;
+      text-align: center;
+    }
+
+    .topo {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .coluna .contagem {
+      flex: 1;
+      display: grid;
+      place-items: center;
+      margin: 0;
+      padding-bottom: 1.5vh;
+      font-size: clamp(1.75rem, 3.2vh + 1vw, 3.25rem);
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .paisagem { animation: surgir 0.9s ease-out both; }
+    }
+  }
+
+  @media (min-width: 48rem) {
+    .contagem { font-size: 2.1rem; }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    main { animation: surgir 0.9s ease-out both; }
+  }
+
+  @keyframes surgir { from { opacity: 0; } }
+</style>
+</head>
+<body>
+<h1 class="sr-only">Dalila & Pedro</h1>
+
+<div class="paisagem">
+  <img class="cena" src="cena.webp" width="1112" height="1022" loading="lazy" alt="Ilustração dos noivos dançando sob uma mangueira, com varal de luzes, mesas e ipês amarelos.">
+  <div class="coluna">
+    <img class="topo" src="topo.webp" width="1112" height="870" loading="lazy" alt="Save the date: Dalila & Pedro, 29 de maio de 2027, Teresina - PI. Site em produção: em breve, todos os detalhes aqui.">
+    <p class="contagem" data-contagem></p>
+  </div>
+</div>
+
+<main>
+
+  <figure class="convite">
+    <picture>
+      <source type="image/webp" srcset="save-the-date-780.webp 780w, save-the-date-1112.webp 1112w" sizes="(min-width: 48rem) 32rem, 90vw">
+      <img loading="lazy" src="save-the-date-1112.jpg" srcset="save-the-date-780.jpg 780w, save-the-date-1112.jpg 1112w" sizes="(min-width: 48rem) 32rem, 90vw" width="1112" height="1892" alt="Save the date: Dalila & Pedro, 29 de maio de 2027, Teresina - PI. Site em produção: em breve, todos os detalhes aqui. Ilustração dos noivos dançando sob uma mangueira, com galhos de caju e varal de luzes.">
+    </picture>
+  </figure>
+
+  <p class="contagem" data-contagem></p>
+</main>
+
+<script>
+  (function () {
+    // Contagem em dias, no horário de Teresina (UTC-3, sem horário de verão)
+    var alvos = document.querySelectorAll("[data-contagem]");
+    var agora = new Date(Date.now() - 3 * 3600 * 1000);
+    var hoje = Date.UTC(agora.getUTCFullYear(), agora.getUTCMonth(), agora.getUTCDate());
+    var dias = Math.round((Date.UTC(2027, 4, 29) - hoje) / 86400000);
+    var texto = dias > 1 ? "Faltam " + dias + " dias." : dias === 1 ? "Falta 1 dia." : dias === 0 ? "É hoje!" : "";
+    for (var i = 0; i < alvos.length; i++) alvos[i].textContent = texto;
+  })();
+</script>
+</body>
+</html>
